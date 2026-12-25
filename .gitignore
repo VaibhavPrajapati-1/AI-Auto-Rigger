@@ -1,0 +1,5 @@
+jobs/
+tmp/
+__pycache__/
+*.ckpt
+*.log
